@@ -10,7 +10,7 @@
   "author": "Htun Aung Kyaw",
   "license": "ISC",
   "dependencies": {
-    "uuid": "^8.2.0"
+    "uuid": "^14.0.0"
   },
   "devDependencies": {
     "nodemon": "^2.0.4"
